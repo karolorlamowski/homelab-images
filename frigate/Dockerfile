@@ -1,4 +1,4 @@
-ARG FRIGATE_VERSION=0.18.2
+ARG FRIGATE_VERSION=0.18.3
 
 FROM ghcr.io/blakeblackshear/frigate:${FRIGATE_VERSION}
 
