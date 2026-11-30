@@ -47,7 +47,7 @@ jobs:
 
     steps:
       - name: Checkout homelab-images
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Plan builds
         id: plan
@@ -172,7 +172,7 @@ jobs:
 
     steps:
       - name: Checkout homelab-images
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up QEMU (multi-arch)
         uses: docker/setup-qemu-action@v3
